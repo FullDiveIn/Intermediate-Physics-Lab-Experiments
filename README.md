@@ -1,1 +1,1 @@
-# Intermediate-Physics-Lab-Experiments
+# Intermediate Physics Lab Experiments
